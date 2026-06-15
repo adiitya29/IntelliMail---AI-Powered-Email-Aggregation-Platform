@@ -1,0 +1,1 @@
+# IntelliMail---AI-Powered-Email-Aggregation-Platform
