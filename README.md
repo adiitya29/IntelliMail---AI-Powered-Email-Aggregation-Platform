@@ -274,16 +274,20 @@ The result is a polished experience that feels comparable to modern commercial S
 📸 Platform Preview
 
 1. Landing Page
-<img width="2560" height="1600" alt="image" src="https://github.com/user-attachments/assets/2052f20c-296a-4485-8898-ebae2a64a7ab" />
+<img width="2560" height="1600" alt="image" src="https://github.com/user-attachments/assets/832201b9-977b-47cb-99e3-04f86eb0c9a8" />
+
 
 2. Dashboard
-<img width="2560" height="1600" alt="image" src="https://github.com/user-attachments/assets/b5ec7c19-69b7-453b-a261-1e372884ab3f" />
+<img width="2560" height="1600" alt="image" src="https://github.com/user-attachments/assets/3a8fa59d-3577-4c42-8565-18cf180a4160" />
+
 
 3. Statistics Dashboard
-<img width="2560" height="1600" alt="image" src="https://github.com/user-attachments/assets/2df0b998-e2ba-40d8-9b88-0961d5006eaf" />
+<img width="2560" height="1600" alt="image" src="https://github.com/user-attachments/assets/13bbe41c-0e31-4f03-9375-4bce68434c18" />
+
 
 4. Settings & Integrations
-<img width="2560" height="1600" alt="image" src="https://github.com/user-attachments/assets/a9371e2d-c2d3-4e3a-a4fd-475b0c87bbb0" />
+<img width="2560" height="1600" alt="image" src="https://github.com/user-attachments/assets/f1bd3ea5-f39e-4039-8cc1-8a369ab5c956" />
+
 
 ⸻
 
